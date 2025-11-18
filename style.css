@@ -1,0 +1,35 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box ;
+}
+body{
+    background-color:wheat;
+}
+h2{
+    color: red;
+}
+
+.h1{
+    /* display: block; */
+    /* margin: 0 auto; */
+    color: rgb(8, 19, 19);
+    /* background-color: blue; */
+      padding-top:250px ;
+    letter-spacing: 4px;
+    line-height: 100px;
+    
+    text-align: center;}
+
+.btn{
+    justify-content:center ;
+    text-align: center;
+    
+    /* background-color:black; */
+}
+
+  
+
+button{
+    background-color: #fff;
+}
